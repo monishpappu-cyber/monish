@@ -1,0 +1,35 @@
+# Dependency directories
+node_modules/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Next.js build outputs
+.next/
+out/
+build/
+
+# Local SQLite databases
+*.db
+*.db-journal
+
+# Environment variable files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
